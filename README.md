@@ -19,3 +19,4 @@ The game supports both *solo* (with a algorithm) and *cooperative* play. Real co
 
 - *Production time:* 60 hours.
 - Made *with heart* for *Haven and Harvest Hack Club* and now for *Taiyaki Hack club* :)!
+- No has generative and code ia in the creation
