@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://cloly56jdpbe5"]
+
+[ext_resource type="Script" uid="uid://bygvy3ts8squo" path="res://scripts/recuadro_saque.gd" id="1_dqo8v"]
+[ext_resource type="Texture2D" uid="uid://fi5a55dkxj6e" path="res://recursos/p1.webp" id="1_yadn7"]
+[ext_resource type="Texture2D" uid="uid://os3sd120cw5w" path="res://recursos/p2.webp" id="2_dqo8v"]
+[ext_resource type="Texture2D" uid="uid://2erp0yhqelj1" path="res://recursos/saca.png" id="3_vcwuh"]
+[ext_resource type="Texture2D" uid="uid://d0g182we1xwm7" path="res://recursos/1796411552344.webp" id="5_vcwuh"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_rb06q"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_yadn7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_dqo8v")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="RecuadroSaque" type="Node2D" unique_id=1983762804]
+script = ExtResource("1_dqo8v")
+
+[node name="P1-2" type="AnimatedSprite2D" parent="." unique_id=313323571]
+position = Vector2(630, 456.00003)
+scale = Vector2(0.6, 0.587)
+sprite_frames = SubResource("SpriteFrames_rb06q")
+frame_progress = 0.10765271
+
+[node name="Saca" type="Sprite2D" parent="." unique_id=1374893578]
+position = Vector2(636, 257)
+scale = Vector2(1.6, 1.6)
+texture = ExtResource("3_vcwuh")
+
+[node name="saqueizq" type="Marker2D" parent="." unique_id=1344539851]
+position = Vector2(1006, 389)
+
+[node name="saqueder" type="Marker2D" parent="." unique_id=1918678393]
+position = Vector2(259, 389)
+
+[node name="SpriteFinal" type="Sprite2D" parent="." unique_id=190224941]
+visible = false
+position = Vector2(661, 313)
+texture = ExtResource("5_vcwuh")

@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://w0kn567cmxr3"]
+
+[ext_resource type="Script" uid="uid://xciheskr3uea" path="res://scripts/intro.gd" id="1_1ly3d"]
+[ext_resource type="Texture2D" uid="uid://b422ksfd7todv" path="res://menus/Logo.png" id="1_vtuhk"]
+[ext_resource type="PackedScene" uid="uid://cdlj7xf55jgpt" path="res://pantallas/menu.tscn" id="2_edjcu"]
+
+[node name="Node2D" type="Node2D" unique_id=518142864]
+script = ExtResource("1_1ly3d")
+escena_menu = ExtResource("2_edjcu")
+
+[node name="Logo" type="Sprite2D" parent="." unique_id=1633729914]
+position = Vector2(639, 362)
+texture = ExtResource("1_vtuhk")

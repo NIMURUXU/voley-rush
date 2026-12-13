@@ -1,0 +1,113 @@
+[gd_scene format=3 uid="uid://bo1jhwyj6oamq"]
+
+[ext_resource type="Script" uid="uid://dt1c3cktxwrlh" path="res://scripts/marcador.gd" id="1_p5f8a"]
+[ext_resource type="Texture2D" uid="uid://c2pb5rk4aa2xd" path="res://numeros/0.webp" id="2_bpl6t"]
+[ext_resource type="Texture2D" uid="uid://c1ksdomr4unqk" path="res://numeros/1.webp" id="3_0c83k"]
+[ext_resource type="Texture2D" uid="uid://fluc4amty1us" path="res://numeros/2.webp" id="4_1karo"]
+[ext_resource type="Texture2D" uid="uid://d4l60s2uo7sru" path="res://numeros/3.webp" id="5_new1w"]
+[ext_resource type="Texture2D" uid="uid://dukrojarsfcn4" path="res://numeros/4.webp" id="6_rk7va"]
+[ext_resource type="Texture2D" uid="uid://fem4vyfsyjti" path="res://numeros/5.webp" id="7_l8c2y"]
+[ext_resource type="Texture2D" uid="uid://d2r0e330noicq" path="res://recursos/punto.png" id="8_0c83k"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rirfs"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_angfd"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_rb06q"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_bpl6t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_0c83k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_1karo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_new1w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_rk7va")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_l8c2y")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_rirfs"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_bpl6t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_0c83k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_1karo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_new1w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_rk7va")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_l8c2y")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Marcador" type="Node2D" unique_id=751738867]
+script = ExtResource("1_p5f8a")
+sprites_numeros = Array[Texture2D]([ExtResource("2_bpl6t"), ExtResource("3_0c83k"), ExtResource("4_1karo"), ExtResource("5_new1w"), ExtResource("6_rk7va"), ExtResource("7_l8c2y")])
+escena_victoria_p1 = "uid://cs0c3jti4a8j2"
+escena_victoria_p2 = "uid://cjtb6wcwsrd6u"
+
+[node name="ZonaIzq" type="Area2D" parent="." unique_id=406553656]
+light_mask = 4
+visibility_layer = 0
+position = Vector2(314, 613)
+scale = Vector2(32, 3)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ZonaIzq" unique_id=2146211333]
+shape = SubResource("RectangleShape2D_rirfs")
+
+[node name="ZonaDer" type="Area2D" parent="." unique_id=513175756]
+light_mask = 4
+visibility_layer = 0
+position = Vector2(957.00006, 613)
+scale = Vector2(32.1, 3)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ZonaDer" unique_id=1970739121]
+shape = SubResource("RectangleShape2D_angfd")
+
+[node name="SaqueIzq" type="Marker2D" parent="." unique_id=855917150]
+position = Vector2(379, 337)
+
+[node name="SaqueDer" type="Marker2D" parent="." unique_id=1569037175]
+position = Vector2(903, 337)
+
+[node name="Interfaz" type="CanvasLayer" parent="." unique_id=994025291]
+
+[node name="Punto" type="Sprite2D" parent="Interfaz" unique_id=609228776]
+visible = false
+position = Vector2(632, 389)
+texture = ExtResource("8_0c83k")
+
+[node name="PuntosIzq" type="AnimatedSprite2D" parent="Interfaz" unique_id=1831156793]
+position = Vector2(574, 47)
+scale = Vector2(0.25, 0.25)
+sprite_frames = SubResource("SpriteFrames_rb06q")
+
+[node name="PuntosDer" type="AnimatedSprite2D" parent="Interfaz" unique_id=489555991]
+position = Vector2(691, 46)
+scale = Vector2(0.25, 0.25)
+sprite_frames = SubResource("SpriteFrames_rirfs")

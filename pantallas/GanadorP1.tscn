@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://cs0c3jti4a8j2"]
+
+[ext_resource type="Script" uid="uid://dxgxqfyitf4p5" path="res://scripts/ganadorp1.gd" id="1_orrua"]
+[ext_resource type="Texture2D" uid="uid://lab8qydy3epw" path="res://menus/chimuelo.webp" id="1_osfai"]
+[ext_resource type="Texture2D" uid="uid://b8hedjeq5g04m" path="res://menus/ganador.png" id="2_orrua"]
+[ext_resource type="Texture2D" uid="uid://b2fc71e6nk55d" path="res://menus/otravez.png" id="3_xn30n"]
+[ext_resource type="Texture2D" uid="uid://cwijr6p6mpswl" path="res://menus/si.png" id="4_p5tt7"]
+[ext_resource type="Texture2D" uid="uid://qmki57fqrglj" path="res://menus/no.png" id="5_606u6"]
+
+[node name="Node2D" type="Node2D" unique_id=1268644671]
+script = ExtResource("1_orrua")
+
+[node name="Chimuelo" type="Sprite2D" parent="." unique_id=1474070185]
+position = Vector2(639, 359.5)
+scale = Vector2(1.2519531, 1.2482638)
+texture = ExtResource("1_osfai")
+
+[node name="Ganador" type="Sprite2D" parent="." unique_id=1049243457]
+position = Vector2(622, 225)
+texture = ExtResource("2_orrua")
+
+[node name="Otravez" type="Sprite2D" parent="." unique_id=922655573]
+position = Vector2(620, 349)
+texture = ExtResource("3_xn30n")
+
+[node name="BtnSi" type="Button" parent="." unique_id=823838488]
+offset_left = 460.0
+offset_top = 424.0
+offset_right = 592.0
+offset_bottom = 532.0
+icon = ExtResource("4_p5tt7")
+flat = true
+
+[node name="BtnNo" type="Button" parent="." unique_id=87531149]
+offset_left = 636.0
+offset_top = 430.0
+offset_right = 744.0
+offset_bottom = 538.0
+icon = ExtResource("5_606u6")
+flat = true

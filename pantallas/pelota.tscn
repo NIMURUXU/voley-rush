@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://doj1lrjpyrnt1"]
+
+[ext_resource type="Script" uid="uid://55xb3ena5vbp" path="res://scripts/rebote.gd" id="1_01q8a"]
+[ext_resource type="Texture2D" uid="uid://d4njg7m8nxxoa" path="res://recursos/balon.webp" id="2_kb4so"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_bqfd1"]
+friction = 0.0
+bounce = 1.45
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_01q8a"]
+radius = 32.55764
+
+[node name="pelota" type="Node2D" unique_id=363559462]
+
+[node name="RigidBody2D" type="RigidBody2D" parent="." unique_id=419022153 groups=["pelota"]]
+visibility_layer = 4
+z_index = 3
+position = Vector2(0, -700)
+physics_material_override = SubResource("PhysicsMaterial_bqfd1")
+gravity_scale = 1.2
+script = ExtResource("1_01q8a")
+
+[node name="Sprite2D" type="Sprite2D" parent="RigidBody2D" unique_id=1346856611]
+position = Vector2(4, 21)
+texture = ExtResource("2_kb4so")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D" unique_id=746897459]
+z_index = 3
+shape = SubResource("CircleShape2D_01q8a")

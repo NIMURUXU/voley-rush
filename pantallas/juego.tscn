@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://dqua4r82vuyto"]
+
+[ext_resource type="Script" uid="uid://bwn7746g5xof5" path="res://scripts/juego.gd" id="1_16p2q"]
+[ext_resource type="PackedScene" uid="uid://bo1jhwyj6oamq" path="res://pantallas/marcador.tscn" id="1_nmd4h"]
+[ext_resource type="PackedScene" uid="uid://bysr43kahe3oc" path="res://pantallas/fondo.tscn" id="1_of3lf"]
+[ext_resource type="PackedScene" uid="uid://dkeeghbw7l7wx" path="res://pantallas/personaje.tscn" id="2_vvobn"]
+[ext_resource type="PackedScene" uid="uid://doj1lrjpyrnt1" path="res://pantallas/pelota.tscn" id="4_16p2q"]
+[ext_resource type="AudioStream" uid="uid://wly0vsjd1gdk" path="res://SFX/juego.mp3" id="5_vvobn"]
+[ext_resource type="PackedScene" uid="uid://cjpnpt284ks1l" path="res://pantallas/pausa.tscn" id="6_4nicp"]
+[ext_resource type="PackedScene" uid="uid://cloly56jdpbe5" path="res://pantallas/RecuadroSaque.tscn" id="8_nqe3m"]
+
+[node name="Juego" type="Node2D" unique_id=820915340]
+script = ExtResource("1_16p2q")
+
+[node name="escenario" parent="." unique_id=1424881093 instance=ExtResource("1_of3lf")]
+
+[node name="personajes" parent="." unique_id=729926325 instance=ExtResource("2_vvobn")]
+
+[node name="pelota" parent="." unique_id=363559462 instance=ExtResource("4_16p2q")]
+position = Vector2(-8, 139)
+
+[node name="Marcador" parent="." unique_id=751738867 instance=ExtResource("1_nmd4h")]
+
+[node name="Pausa" parent="." unique_id=1074852187 instance=ExtResource("6_4nicp")]
+process_mode = 3
+z_index = 2
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 3.0
+offset_right = 3.0
+grow_horizontal = 1
+grow_vertical = 1
+
+[node name="MusicaJuego" type="AudioStreamPlayer" parent="." unique_id=439564301]
+stream = ExtResource("5_vvobn")
+volume_db = -8.235
+
+[node name="RecuadroSaque" parent="." unique_id=1983762804 instance=ExtResource("8_nqe3m")]
+top_level = true
+duracion_sorteo = 3.0
+tiempo_resultado = 1.0

@@ -1,0 +1,169 @@
+[gd_scene format=3 uid="uid://dkeeghbw7l7wx"]
+
+[ext_resource type="Script" uid="uid://blqvjv488c1bj" path="res://scripts/movimientop1.gd" id="1_mwb31"]
+[ext_resource type="Texture2D" uid="uid://cgjs7h218jl6" path="res://personajes/blanco1.webp" id="2_bqfd1"]
+[ext_resource type="Texture2D" uid="uid://c112lhdewovnj" path="res://personajes/negro1.webp" id="2_iewo0"]
+[ext_resource type="Texture2D" uid="uid://bgwkdnrigr2sd" path="res://personajes/blanco2.webp" id="3_73cfh"]
+[ext_resource type="Texture2D" uid="uid://ib222h11g6md" path="res://personajes/negro2.webp" id="3_iewo0"]
+[ext_resource type="Script" uid="uid://cujv6x28atpba" path="res://scripts/movimientop2.gd" id="6_fy5gu"]
+[ext_resource type="Texture2D" uid="uid://x1omt8mtld8y" path="res://personajes/saltos/salton1.webp" id="6_qq5jr"]
+[ext_resource type="Texture2D" uid="uid://di6xwynsam86m" path="res://personajes/saltos/saltob1.webp" id="6_qtw0i"]
+[ext_resource type="Texture2D" uid="uid://cdu0upy3w3yce" path="res://personajes/saltos/salton2.webp" id="7_3fndy"]
+[ext_resource type="Script" uid="uid://6w7qkmqnc5om" path="res://scripts/zonagolpe.gd" id="7_fy5gu"]
+[ext_resource type="Texture2D" uid="uid://7hhnw5723d8n" path="res://personajes/saltos/saltob2.webp" id="7_m47gn"]
+[ext_resource type="Texture2D" uid="uid://b3v0a0ncieym3" path="res://personajes/saltos/saltob4.webp" id="8_rcrf8"]
+[ext_resource type="Texture2D" uid="uid://bqbyj48crny2u" path="res://personajes/saltos/salton3.webp" id="8_xjkcy"]
+[ext_resource type="Texture2D" uid="uid://biumwlrf1houn" path="res://personajes/saltos/salton4.webp" id="9_e1neq"]
+[ext_resource type="Texture2D" uid="uid://c6oxqwj7w7qp4" path="res://personajes/saltos/saltob3.webp" id="9_lybqj"]
+[ext_resource type="Texture2D" uid="uid://cbdxeexvmu5ue" path="res://personajes/saltos/saltob5.webp" id="10_c425y"]
+[ext_resource type="Texture2D" uid="uid://jspbh11lsvu" path="res://personajes/saltos/salton5.webp" id="10_odkxm"]
+[ext_resource type="Texture2D" uid="uid://b7ogw83mb5h5b" path="res://personajes/saltos/salton6.webp" id="11_6t6xq"]
+[ext_resource type="Texture2D" uid="uid://bp8jb46lml6dm" path="res://personajes/saltos/saltob6.webp" id="11_oobsq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rb06q"]
+size = Vector2(23.599998, 35.199997)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_rirfs"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_bqfd1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_73cfh")
+}],
+"loop": 0,
+"name": &"caminatablanco",
+"speed": 9.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_iewo0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_iewo0")
+}],
+"loop": 0,
+"name": &"caminatanegro",
+"speed": 9.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_qtw0i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_m47gn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_rcrf8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_lybqj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_lybqj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_lybqj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_c425y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_oobsq")
+}],
+"loop": 1,
+"name": &"saltob",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_qq5jr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_3fndy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_xjkcy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_e1neq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_odkxm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_e1neq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_odkxm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_6t6xq")
+}],
+"loop": 0,
+"name": &"salton",
+"speed": 7.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rirfs"]
+size = Vector2(24.000006, 36)
+
+[node name="personajes" type="Node2D" unique_id=729926325]
+position = Vector2(200, 480)
+
+[node name="gatoblanco" type="CharacterBody2D" parent="." unique_id=1927219878 groups=["jugador1"]]
+visibility_layer = 2
+position = Vector2(800, 0)
+scale = Vector2(0.7, 0.7)
+platform_on_leave = 2
+script = ExtResource("6_fy5gu")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="gatoblanco" unique_id=1110963884]
+position = Vector2(0, 7.0000305)
+scale = Vector2(5, 2.5)
+shape = SubResource("RectangleShape2D_rb06q")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="gatoblanco" unique_id=1634178208]
+position = Vector2(4.285714, 2.857134)
+sprite_frames = SubResource("SpriteFrames_rirfs")
+animation = &"saltob"
+
+[node name="ZonaGolpe2" type="Area2D" parent="gatoblanco" unique_id=1867844126]
+light_mask = 4
+visibility_layer = 0
+script = ExtResource("7_fy5gu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="gatoblanco/ZonaGolpe2" unique_id=904655858]
+position = Vector2(-6.1035156e-05, 7)
+scale = Vector2(5, 2.5)
+shape = SubResource("RectangleShape2D_rirfs")
+
+[node name="gatonegro" type="CharacterBody2D" parent="." unique_id=1106446296 groups=["jugador2"]]
+visibility_layer = 2
+scale = Vector2(0.75, 0.75)
+platform_on_leave = 2
+script = ExtResource("1_mwb31")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="gatonegro" unique_id=473331461]
+position = Vector2(4, -1.333374)
+scale = Vector2(0.9017018, 0.8856466)
+sprite_frames = SubResource("SpriteFrames_rirfs")
+animation = &"salton"
+frame = 5
+frame_progress = 1.0
+offset = Vector2(3, -4)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="gatonegro" unique_id=1231415871]
+position = Vector2(0.99998474, 2)
+scale = Vector2(5, 2.5)
+shape = SubResource("RectangleShape2D_rb06q")
+
+[node name="ZonaGolpe" type="Area2D" parent="gatonegro" unique_id=225325793]
+light_mask = 4
+visibility_layer = 0
+script = ExtResource("7_fy5gu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="gatonegro/ZonaGolpe" unique_id=826035148]
+scale = Vector2(5, 2.5)
+shape = SubResource("RectangleShape2D_rirfs")

@@ -1,0 +1,186 @@
+[gd_scene format=3 uid="uid://cdlj7xf55jgpt"]
+
+[ext_resource type="Script" uid="uid://ci115g8rtxyes" path="res://scripts/menu.gd" id="1_l2ksw"]
+[ext_resource type="PackedScene" uid="uid://dqua4r82vuyto" path="res://pantallas/juego.tscn" id="2_rd1i1"]
+[ext_resource type="Texture2D" uid="uid://p8u43a721oys" path="res://menus/1796159251739.webp" id="3_2dv57"]
+[ext_resource type="Texture2D" uid="uid://xft7trsea4p1" path="res://menus/1796159246829.webp" id="4_gsagu"]
+[ext_resource type="Texture2D" uid="uid://da2caq2cxk0jt" path="res://menus/play.png" id="5_2g4c5"]
+[ext_resource type="Texture2D" uid="uid://bfevmr5xnpasv" path="res://menus/credits.png" id="6_s0n3i"]
+[ext_resource type="Texture2D" uid="uid://coowppuatf4bg" path="res://recursos/nube1.png" id="7_mxk5p"]
+[ext_resource type="Texture2D" uid="uid://b1b8q1buns2o3" path="res://recursos/nube2.png" id="8_57fvu"]
+[ext_resource type="Texture2D" uid="uid://bhu6x3ooaveph" path="res://recursos/1v1.png" id="9_2dv57"]
+[ext_resource type="Texture2D" uid="uid://cuwjrseip3sji" path="res://recursos/1vCPU.png" id="10_gsagu"]
+[ext_resource type="Texture2D" uid="uid://clt5wfynrtl8r" path="res://recursos/retroceder.png" id="11_gsagu"]
+
+[node name="Control" type="Control" unique_id=1025787619]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_l2ksw")
+escena_juego = ExtResource("2_rd1i1")
+
+[node name="Fondo" type="Sprite2D" parent="." unique_id=1024655843]
+z_index = -2
+position = Vector2(640, 360.00003)
+scale = Vector2(1.2499999, 1.2430556)
+texture = ExtResource("3_2dv57")
+
+[node name="Titulo" type="TextureRect" parent="." unique_id=884918156]
+layout_mode = 0
+offset_left = 53.0
+offset_top = 76.0
+offset_right = 1077.0
+offset_bottom = 652.0
+texture = ExtResource("4_gsagu")
+
+[node name="BotonJugar" type="VBoxContainer" parent="." unique_id=315731038]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.39800003
+anchor_top = 0.76000005
+anchor_right = 0.39800003
+anchor_bottom = 0.76000005
+offset_left = -255.44003
+offset_top = -58.200012
+offset_right = 249.55997
+offset_bottom = 57.799988
+
+[node name="Button" type="Button" parent="BotonJugar" unique_id=1755338874]
+custom_minimum_size = Vector2(90, 74)
+layout_mode = 2
+icon = ExtResource("5_2g4c5")
+flat = true
+expand_icon = true
+
+[node name="BotonCreditos" type="VBoxContainer" parent="." unique_id=597668344]
+layout_mode = 1
+anchors_preset = -1
+offset_left = 305.0
+offset_top = 568.0
+offset_right = 810.0
+offset_bottom = 642.0
+
+[node name="Button" type="Button" parent="BotonCreditos" unique_id=986208568]
+custom_minimum_size = Vector2(90, 74)
+layout_mode = 2
+icon = ExtResource("6_s0n3i")
+flat = true
+expand_icon = true
+
+[node name="Nubes" type="Node2D" parent="." unique_id=1470128327]
+top_level = true
+
+[node name="nube1" type="TextureRect" parent="Nubes" unique_id=97979049 groups=["nubesatras"]]
+top_level = true
+z_index = -1
+offset_left = -1040.0
+offset_top = 28.0
+offset_right = -430.0
+offset_bottom = 158.0
+texture = ExtResource("7_mxk5p")
+metadata/_edit_use_anchors_ = true
+
+[node name="nube2" type="TextureRect" parent="Nubes" unique_id=1184377013 groups=["nubesatras"]]
+top_level = true
+z_index = -1
+offset_left = -782.0
+offset_top = 130.0
+offset_right = -172.0
+offset_bottom = 260.0
+texture = ExtResource("7_mxk5p")
+metadata/_edit_use_anchors_ = true
+
+[node name="nube3" type="TextureRect" parent="Nubes" unique_id=1479662671 groups=["nubesatras"]]
+top_level = true
+z_index = -1
+offset_left = -1980.0
+offset_top = 126.0
+offset_right = -1370.0
+offset_bottom = 256.0
+texture = ExtResource("7_mxk5p")
+metadata/_edit_use_anchors_ = true
+
+[node name="nube4" type="TextureRect" parent="Nubes" unique_id=1738141955 groups=["nubesadelante"]]
+top_level = true
+z_index = 1
+offset_left = -363.0
+offset_top = 33.0
+offset_right = 247.0
+offset_bottom = 163.0
+texture = ExtResource("8_57fvu")
+metadata/_edit_use_anchors_ = true
+
+[node name="nube5" type="TextureRect" parent="Nubes" unique_id=1709107106 groups=["nubesadelante"]]
+top_level = true
+z_index = 1
+offset_left = -1376.0
+offset_top = 46.0
+offset_right = -766.0
+offset_bottom = 176.0
+texture = ExtResource("8_57fvu")
+metadata/_edit_use_anchors_ = true
+
+[node name="nube6" type="TextureRect" parent="Nubes" unique_id=437565411 groups=["nubesadelante"]]
+top_level = true
+z_index = 1
+offset_left = -1978.0
+offset_top = -20.0
+offset_right = -1368.0
+offset_bottom = 110.0
+texture = ExtResource("8_57fvu")
+metadata/_edit_use_anchors_ = true
+
+[node name="Oscurecer" type="ColorRect" parent="." unique_id=117617504]
+visible = false
+z_index = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.012617188, 0.012171628, 0.012617188, 0.7176471)
+
+[node name="SelectorModo" type="Control" parent="." unique_id=415497546]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Opciones" type="Control" parent="SelectorModo" unique_id=115771681]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Boton1v1" type="Button" parent="SelectorModo/Opciones" unique_id=235354580]
+z_index = 2
+layout_mode = 0
+offset_left = 182.0
+offset_top = 217.0
+offset_right = 640.0
+offset_bottom = 297.0
+theme_override_constants/outline_size = 0
+icon = ExtResource("9_2dv57")
+flat = true
+
+[node name="Boton1vCPU" type="Button" parent="SelectorModo/Opciones" unique_id=1277887497]
+z_index = 2
+layout_mode = 0
+offset_left = 437.0
+offset_top = 327.0
+offset_right = 895.0
+offset_bottom = 407.0
+icon = ExtResource("10_gsagu")
+flat = true
+
+[node name="BotonVolver" type="Button" parent="SelectorModo/Opciones" unique_id=1163487805]
+z_index = 2
+layout_mode = 0
+offset_left = 867.0
+offset_top = 429.0
+offset_right = 1005.0
+offset_bottom = 537.0
+icon = ExtResource("11_gsagu")
+flat = true

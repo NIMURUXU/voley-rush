@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://cjpnpt284ks1l"]
+
+[ext_resource type="Script" uid="uid://2uwcf276layp" path="res://scripts/pausa.gd" id="1_tpixr"]
+[ext_resource type="Texture2D" uid="uid://b8l3j5iwgm1od" path="res://menus/BotonContinue.webp" id="2_d2ivy"]
+[ext_resource type="Texture2D" uid="uid://dgp6k5jt5jdb0" path="res://menus/BotonRestar.webp" id="3_5oqa0"]
+[ext_resource type="Texture2D" uid="uid://bq4whqbl6i8qi" path="res://menus/BotonSalir.webp" id="4_xg1x6"]
+[ext_resource type="Texture2D" uid="uid://bj1xgkf1xlqxs" path="res://menus/BotonPause.webp" id="5_pav1r"]
+
+[node name="Pausa" type="Control" unique_id=1074852187]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_tpixr")
+
+[node name="FondoOscuro" type="ColorRect" parent="." unique_id=379681050]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.012617188, 0.012617188, 0.012617188, 0.5647059)
+
+[node name="PanelLibre" type="Control" parent="FondoOscuro" unique_id=1561892086]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="BtnReanudar" type="Button" parent="FondoOscuro/PanelLibre" unique_id=599270732]
+layout_mode = 0
+offset_left = 158.0
+offset_top = 247.0
+offset_right = 550.0
+offset_bottom = 639.0
+scale = Vector2(0.5, 0.5)
+icon = ExtResource("2_d2ivy")
+flat = true
+
+[node name="BtnReiniciar" type="Button" parent="FondoOscuro/PanelLibre" unique_id=834410826]
+layout_mode = 0
+offset_left = 533.0
+offset_top = 250.0
+offset_right = 925.0
+offset_bottom = 642.0
+scale = Vector2(0.5, 0.5)
+icon = ExtResource("3_5oqa0")
+flat = true
+
+[node name="BtnMenu" type="Button" parent="FondoOscuro/PanelLibre" unique_id=1450362979]
+layout_mode = 0
+offset_left = 886.0
+offset_top = 256.0
+offset_right = 1278.0
+offset_bottom = 648.0
+scale = Vector2(0.5, 0.5)
+icon = ExtResource("4_xg1x6")
+flat = true
+
+[node name="BotonPause" type="Control" parent="." unique_id=2018852850]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Button" type="Button" parent="BotonPause" unique_id=2110241739]
+process_mode = 1
+layout_mode = 0
+offset_left = 1177.0
+offset_top = 13.999999
+offset_right = 1569.0
+offset_bottom = 406.0
+scale = Vector2(0.2, 0.2)
+icon = ExtResource("5_pav1r")
+flat = true
